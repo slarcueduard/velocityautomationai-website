@@ -1,0 +1,181 @@
+{
+  "header": {
+    "howItWorks": "How It Works",
+    "services": "Services",
+    "aiTool": "AI Tool",
+    "fields": "Industries",
+    "getInTouch": "Get In Touch"
+  },
+  "hero": {
+    "title1": "Accelerate Your Business with",
+    "title2": "AI Automation",
+    "subtitle": "Custom AI solutions that simplify work and accelerate your business growth.",
+    "cta1": "Discover Your Solution",
+    "cta2": "Get a Free Consultation"
+  },
+  "solutionFinder": {
+    "title": "Find Your Perfect AI Solution",
+    "subtitle": "Describe your business challenge and our AI will suggest tailored automation solutions.",
+    "formPlaceholder": "e.g., 'Manual customer support emails take too much time.'",
+    "buttonText": "Generate Solutions",
+    "refineButton": "Get Final Solution",
+    "answerPlaceholder": "Type your answer here...",
+    "loading": "Analyzing your challenge and generating solutions...",
+    "errorTitle": "Error",
+    "errorHighDemand": "Our AI is in high demand right now. Please try again in a few moments.",
+    "errorGeneral": "An unexpected error occurred. Please try again.",
+    "resultsSummaryTitle": "AI Summary",
+    "resultsSolutionsTitle": "Suggested Solutions",
+    "resultsQuestionsTitle": "Refine Your Solution",
+    "finalSolutionTitle": "Your Personalized AI Solution",
+    "resultsCta": "Discuss these solutions"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Our simple, collaborative process to revolutionize your business.",
+    "step1": {
+      "title": "Schedule a Call",
+      "description": "You explain your business, your challenges, and your goals. We listen."
+    },
+    "step2": {
+      "title": "We Analyze & Strategize",
+      "description": "Our experts dive deep to understand your workflows and pinpoint key areas for automation."
+    },
+    "step3": {
+      "title": "Receive Your AI Solution",
+      "description": "We deliver a custom AI automation plan designed to boost profits, save time, and simplify your life."
+    },
+    "videoLoading": "Generating your personalized video...",
+    "videoError": "Sorry, the video couldn't be generated at this time. Please check back later."
+  },
+  "services": {
+    "title": "Our Automation Services",
+    "subtitle": "We offer a wide range of AI-powered services to transform your business.",
+    "dataProcessing": {
+      "title": "Intelligent Data Processing",
+      "description": "Automate data entry, extraction, and analysis."
+    },
+    "workflowAutomation": {
+      "title": "Process & Workflow Automation",
+      "description": "Streamline your unique operations with custom AI."
+    },
+    "marketAnalysis": {
+      "title": "AI-Powered Market Analysis",
+      "description": "Analyze market trends and gain predictive insights."
+    },
+    "predictiveAnalytics": {
+      "title": "Predictive Analytics",
+      "description": "Forecast failures and reduce operational downtime."
+    },
+    "crmAutomation": {
+      "title": "Automated Lead Management",
+      "description": "Enhance your CRM with AI lead scoring and communication."
+    },
+    "contentCreation": {
+      "title": "Automated Content Creation",
+      "description": "Generate and schedule high-quality social media posts."
+    },
+    "aiSupportConsulting": {
+      "title": "AI Support & Consulting",
+      "description": "Get expert guidance and 24/7 AI-powered support."
+    },
+    "aiBranding": {
+      "title": "AI Branding",
+      "description": "Build your brand with AI-driven marketing and websites."
+    }
+  },
+  "fields": {
+    "title": "Industries We Transform",
+    "subtitle": "Custom intelligence for every sector.",
+    "renewableEnergy": {
+      "title": "Renewable Energy",
+      "description": "Optimize grid management and automate maintenance."
+    },
+    "logistics": {
+      "title": "Logistics & Transportation",
+      "description": "Automate route planning and track shipments in real-time."
+    },
+    "hospitality": {
+      "title": "Hospitality",
+      "description": "Streamline guest reservations and communication."
+    },
+    "manufacturing": {
+      "title": "Manufacturing",
+      "description": "Enhance supply chains and production line efficiency."
+    },
+    "ecommerce": {
+      "title": "E-commerce & Retail",
+      "description": "Automate order processing and deliver personalization."
+    },
+    "investments": {
+      "title": "Investments",
+      "description": "Utilize AI for market analysis and risk management."
+    },
+    "influencers": {
+      "title": "Social Media & Influencers",
+      "description": "Automate content creation and engagement analysis."
+    },
+    "webDesign": { 
+      "title": "Web Design", 
+      "description": "AI generates layouts and content for high conversion." 
+    },
+    "realEstate": { 
+      "title": "Real Estate", 
+      "description": "Virtual agents qualify leads and schedule viewings." 
+    }
+  },
+  "appBanner": {
+    "title": "Social Spark AI",
+    "description": "Your intelligent companion for viral growth and strategy.",
+    "button": "Launch Social Spark"
+  },
+  "contactForm": {
+    "title": "Get in Touch",
+    "description": "Ready to accelerate your growth? Fill out the form to start the conversation.",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "your.email@example.com",
+    "messageLabel": "How can we help?",
+    "messagePlaceholder": "Describe your business needs...",
+    "submitButton": "Send Message",
+    "toastTitle": "Message Sent!",
+    "toastDescription": "Thank you for your interest. We'll be in touch shortly."
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "viewAll": "View All",
+    "showLess": "Show Less"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about our AI solutions and collaboration process.",
+    "items": [
+      {
+        "q": "How does the custom solution process work?",
+        "a": "The process is simple and transparent. First, you describe your challenge via email or our AI tool. Next, we schedule a discovery call to understand your business deep-dive. Finally, we research and develop a tailored AI architecture to solve that specific problem."
+      },
+      {
+        "q": "Do you offer ready-made AI products?",
+        "a": "Yes. Velocity AI creates powerful, general-purpose SaaS tools available on a subscription basis. These pre-built solutions allow you to start automating immediately. All our subscription plans include a 5-day free trial so you can test the value risk-free."
+      },
+      {
+        "q": "How are custom projects priced?",
+        "a": "We operate on a milestone basis to ensure satisfaction. Clients pay an initial fee for the development of an MVP (Minimum Viable Product). If the MVP does not meet the agreed success criteria, we offer a refund. Once you decide to proceed to the full-scale production version, the remaining balance is paid."
+      },
+      {
+        "q": "Do you integrate directly into legacy platforms?",
+        "a": "We specialize in building powerful, stand-alone AI solutions and independent dashboards. While our agents can interact with data, we do not offer deep plugin development or embedded integration services for third-party legacy platforms at this time."
+      },
+      {
+        "q": "How secure is my business data?",
+        "a": "Security is our top priority. We use enterprise-grade encryption and strictly adhere to data privacy regulations. Your data is used solely for training your specific AI models and is never shared externally."
+      },
+      {
+        "q": "What makes Velocity different from a standard agency?",
+        "a": "We don't just sell software; we sell automated outcomes. We combine strategic business consulting with cutting-edge AI engineering to deliver systems that actually drive ROI, not just 'chatbots'."
+      }
+    ]
+  }
+}

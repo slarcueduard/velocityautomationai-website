@@ -1,0 +1,181 @@
+{
+  "header": {
+    "howItWorks": "Cum Funcționează",
+    "services": "Servicii",
+    "aiTool": "Instrument AI",
+    "fields": "Industrii",
+    "getInTouch": "Contactează-ne"
+  },
+  "hero": {
+    "title1": "Accelerează-ți Afacerea cu",
+    "title2": "Automatizare AI",
+    "subtitle": "Soluții AI personalizate care simplifică munca și accelerează creșterea afacerii tale.",
+    "cta1": "Descoperă Soluția Ta",
+    "cta2": "Obține o Consultație Gratuită"
+  },
+  "solutionFinder": {
+    "title": "Găsește Soluția AI Perfectă",
+    "subtitle": "Descrie provocarea afacerii tale și AI-ul nostru va sugera soluții de automatizare personalizate.",
+    "formPlaceholder": "ex., 'Email-urile de suport manuale durează prea mult.'",
+    "buttonText": "Generează Soluții",
+    "refineButton": "Obține Soluția Finală",
+    "answerPlaceholder": "Scrie răspunsul tău aici...",
+    "loading": "Se analizează provocarea și se generează soluții...",
+    "errorTitle": "Eroare",
+    "errorHighDemand": "AI-ul nostru este foarte solicitat în acest moment. Te rugăm să încerci din nou în câteva momente.",
+    "errorGeneral": "A apărut o eroare neașteptată. Te rugăm să încerci din nou.",
+    "resultsSummaryTitle": "Rezumat AI",
+    "resultsSolutionsTitle": "Soluții Sugerate",
+    "resultsQuestionsTitle": "Perfecționează-ți Soluția",
+    "finalSolutionTitle": "Soluția ta AI personalizată",
+    "resultsCta": "Discută aceste soluții"
+  },
+  "howItWorks": {
+    "title": "Cum Funcționează",
+    "subtitle": "Procesul nostru simplu și colaborativ pentru a vă revoluționa afacerea.",
+    "step1": {
+      "title": "Programați o Apelare",
+      "description": "Ne explicați afacerea, provocările și obiectivele dumneavoastră. Noi ascultăm."
+    },
+    "step2": {
+      "title": "Analizăm și Elaborăm Strategii",
+      "description": "Experții noștri analizează în profunzime fluxurile de lucru și identifică zonele cheie pentru automatizare."
+    },
+    "step3": {
+      "title": "Primiți Soluția AI",
+      "description": "Livrăm un plan personalizat de automatizare AI conceput pentru a crește profiturile, a economisi timp și a vă simplifica viața."
+    },
+    "videoLoading": "Se generează videoclipul personalizat...",
+    "videoError": "Ne pare rău, videoclipul nu a putut fi generat în acest moment. Vă rugăm să reveniți mai târziu."
+  },
+  "services": {
+    "title": "Serviciile Noastre de Automatizare",
+    "subtitle": "Oferim o gamă largă de servicii bazate pe AI pentru a-ți transforma afacerea.",
+    "dataProcessing": {
+      "title": "Procesare Inteligentă a Datelor",
+      "description": "Automatizați introducerea, extragerea și analiza datelor."
+    },
+    "workflowAutomation": {
+      "title": "Automatizarea Proceselor",
+      "description": "Eficientizați-vă operațiunile unice cu fluxuri de lucru AI."
+    },
+    "marketAnalysis": {
+      "title": "Analiza Pieței cu AI",
+      "description": "Analizați tendințele pieței și obțineți perspective predictive."
+    },
+    "predictiveAnalytics": {
+      "title": "Analiză Predictivă",
+      "description": "Prognozați defecțiunile și reduceți timpul de inactivitate."
+    },
+    "crmAutomation": {
+      "title": "Management Automatizat al Lead-urilor",
+      "description": "Îmbunătățiți CRM-ul cu scorarea lead-urilor și comunicare AI."
+    },
+    "contentCreation": {
+      "title": "Creare Automată de Conținut",
+      "description": "Generați și programați postări de calitate pe rețelele sociale."
+    },
+    "aiSupportConsulting": {
+      "title": "Suport și Consultanță AI",
+      "description": "Obțineți îndrumare de specialitate și suport AI 24/7."
+    },
+    "aiBranding": {
+      "title": "Branding AI",
+      "description": "Construiți brandul cu marketing și site-uri web AI."
+    }
+  },
+  "fields": {
+    "title": "Automatizare în Diverse Industrii",
+    "subtitle": "Aplicăm automatizarea într-o gamă diversă de domenii pentru a spori eficiența și creșterea.",
+    "renewableEnergy": {
+      "title": "Energie Regenerabilă",
+      "description": "Optimizați managementul rețelei și automatizați întreținerea."
+    },
+    "logistics": {
+      "title": "Logistică și Transport",
+      "description": "Automatizați planificarea rutelor și urmărirea expedierilor."
+    },
+    "hospitality": {
+      "title": "Ospitalitate",
+      "description": "Eficientizați rezervările oaspeților și comunicarea."
+    },
+    "manufacturing": {
+      "title": "Producție",
+      "description": "Îmbunătățiți lanțurile de aprovizionare și eficiența producției."
+    },
+    "ecommerce": {
+      "title": "E-commerce și Retail",
+      "description": "Automatizați procesarea comenzilor și personalizarea."
+    },
+    "investments": {
+      "title": "Investiții",
+      "description": "Utilizați AI pentru analiza pieței și managementul riscurilor."
+    },
+    "influencers": {
+      "title": "Social Media și Influenceri",
+      "description": "Automatizați crearea de conținut și analiza interacțiunii."
+    },
+    "webDesign": { 
+      "title": "Web Design", 
+      "description": "AI generează layout-uri și conținut pentru conversii mari." 
+    },
+    "realEstate": { 
+      "title": "Imobiliare", 
+      "description": "Agenți virtuali califică lead-uri și programează vizionări." 
+    }
+  },
+  "appBanner": {
+    "title": "Social Spark AI",
+    "description": "Companionul tău inteligent pentru creștere virală și strategie.",
+    "button": "Lansează Social Spark"
+  },
+  "contactForm": {
+    "title": "Contactează-ne",
+    "description": "Sunteți gata să vă accelerați creșterea? Completați formularul pentru a începe conversația.",
+    "nameLabel": "Nume",
+    "namePlaceholder": "Numele Tău",
+    "emailPlaceholder": "emailul.tau@exemplu.com",
+    "messageLabel": "Cum te putem ajuta?",
+    "messagePlaceholder": "Descrie nevoile afacerii tale...",
+    "submitButton": "Trimite Mesajul",
+    "toastTitle": "Mesaj Trimis!",
+    "toastDescription": "Îți mulțumim pentru interes. Te vom contacta în curând."
+  },
+  "footer": {
+    "rights": "Toate drepturile rezervate."
+  },
+  "common": {
+    "viewAll": "Vezi Tot",
+    "showLess": "Arată Mai Puțin"
+  },
+  "faq": {
+    "title": "Întrebări Frecvente",
+    "subtitle": "Tot ce trebuie să știi despre soluțiile noastre AI și procesul de colaborare.",
+    "items": [
+      {
+        "q": "Cum funcționează procesul pentru soluții personalizate?",
+        "a": "Procesul este simplu și transparent. Întâi, descrii problema prin email sau folosind unealta noastră AI. Apoi, stabilim un apel de descoperire pentru a înțelege afacerea în detaliu. În final, cercetăm și dezvoltăm o arhitectură AI personalizată pentru a rezolva problema specifică."
+      },
+      {
+        "q": "Oferiți produse AI gata construite?",
+        "a": "Da. Velocity AI creează instrumente SaaS generale, puternice, disponibile pe bază de abonament. Aceste soluții 'la cheie' îți permit să automatizezi imediat. Toate abonamentele includ o perioadă de probă gratuită de 5 zile pentru a testa valoarea fără riscuri."
+      },
+      {
+        "q": "Cum se face plata pentru proiectele custom?",
+        "a": "Lucrăm pe bază de etape pentru a garanta satisfacția. Clienții plătesc o sumă inițială pentru un MVP (Produs Minim Viabil). Dacă MVP-ul nu satisface criteriile, returnăm banii. Dacă decideți dezvoltarea produsului final complet, se achită restul sumei stabilite la început."
+      },
+      {
+        "q": "Integrați soluțiile în platforme existente?",
+        "a": "Suntem specializați în construirea de soluții AI autonome (stand-alone) și dashboard-uri independente. Deși agenții noștri pot interacționa cu date, nu oferim servicii de dezvoltare de plugin-uri sau integrări adânci în platforme legacy terțe în acest moment."
+      },
+      {
+        "q": "Sunt datele afacerii mele în siguranță?",
+        "a": "Securitatea este prioritatea noastră. Folosim criptare de nivel enterprise și respectăm strict reglementările privind confidențialitatea datelor. Datele tale sunt folosite exclusiv pentru modelele tale AI și nu sunt partajate extern."
+      },
+      {
+        "q": "Prin ce diferă Velocity de o agenție standard?",
+        "a": "Noi nu vindem doar software, vindem rezultate automatizate. Combinăm consultanța strategică de afaceri cu ingineria AI de vârf pentru a livra sisteme care aduc ROI real, nu doar simpli 'chatboți'."
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 13% 11%; /* Graphite Gray */
+    --foreground: 210 40% 98%;
+    
+    --card: 220 13% 15%;
+    --card-foreground: 210 40% 98%;
+    
+    --popover: 220 13% 9%;
+    --popover-foreground: 210 40% 98%;
+    
+    --primary: 25 95% 53%; /* Signal Orange */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 220 13% 30%;
+    --secondary-foreground: 210 40% 98%;
+    
+    --muted: 220 13% 25%;
+    --muted-foreground: 210 40% 65%;
+    
+    --accent: 172 80% 40%; /* Electric Teal */
+    --accent-foreground: 210 40% 98%;
+    
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --border: 220 13% 20%;
+    --input: 220 13% 20%;
+    --ring: 172 80% 45%;
+    --radius: 0.5rem;
+  }
+ 
+  .dark {
+    --background: 220 13% 11%;
+    --foreground: 210 40% 98%;
+    --card: 220 13% 15%;
+    --card-foreground: 210 40% 98%;
+    --popover: 220 13% 9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 25 95% 53%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 220 13% 30%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 220 13% 25%;
+    --muted-foreground: 210 40% 65%;
+    --accent: 172 80% 40%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 13% 20%;
+    --input: 220 13% 20%;
+    --ring: 172 80% 45%;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    /* Grid pattern subtil si fundal spre negru/gri */
+    background-color: #020202;
+    background-image: radial-gradient(#334155 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
+
+@layer utilities {
+  .animated-gradient {
+    background-size: 200% 200%;
+    background-image: linear-gradient(
+      -45deg,
+      hsl(var(--background)),
+      hsl(var(--accent) / 0.1),
+      hsl(var(--background)),
+      hsl(var(--primary) / 0.1)
+    );
+    animation: gradient-animation 15s ease infinite;
+  }
+
+  @keyframes gradient-animation {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}
